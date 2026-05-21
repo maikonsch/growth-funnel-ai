@@ -2,7 +2,7 @@
 
 A Claude Code plugin that connects Meta Ads and Microsoft Clarity to identify funnel bottlenecks, generate copy variants using proven frameworks, and structure A/B tests — all from your terminal.
 
-Built as a case study in AI-native growth tooling. Fork it, adapt it, or use it as a reference for building your own Claude Code plugins.
+An open-source example of what's possible when you combine Claude Code with live marketing data. Fork it, adapt it, or use it as a reference for building your own Claude Code plugins.
 
 ---
 
@@ -148,7 +148,7 @@ This is designed to be forked and extended. Common additions:
 
 ## About
 
-Built by [Mike](https://github.com/maikonsch) as a case study in Claude Code plugin architecture and AI-native growth tooling.
+Built by [Mike](https://github.com/maikonsch) to demonstrate what's possible when you bring Claude Code into a real growth workflow — connecting live ad data, behavioral analytics, and copywriting frameworks into a single automated loop.
 
 The architecture is deliberately transparent: every decision made by Claude is traceable to a specific framework in `shared/references/`. This makes it auditable, extensible, and easy to debug when the AI produces something unexpected.
 
