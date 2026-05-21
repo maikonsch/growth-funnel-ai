@@ -1,0 +1,13 @@
+{
+  "name": "growth-funnel-ai",
+  "description": "AI-powered sales funnel analysis, copy optimization, and A/B testing using Meta Ads and Microsoft Clarity data",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mike",
+    "url": "https://github.com/maikonsch"
+  },
+  "homepage": "https://github.com/maikonsch/growth-funnel-ai",
+  "repository": "https://github.com/maikonsch/growth-funnel-ai",
+  "license": "MIT",
+  "keywords": ["growth", "funnel", "meta-ads", "clarity", "copywriting", "ab-testing", "conversion"]
+}

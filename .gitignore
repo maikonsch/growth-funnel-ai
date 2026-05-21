@@ -1,0 +1,14 @@
+# Credentials — never commit these
+.env
+*.env.local
+*.env.production
+
+# Plugin output files — generated per-session, not part of the plugin
+funnel-report-*.md
+landing-*.html
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
